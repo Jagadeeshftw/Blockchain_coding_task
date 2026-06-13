@@ -1,0 +1,16 @@
+[package]
+name = "rust_blockchain"
+version = "0.1.0"
+edition = "2021"
+description = "A simple command-line blockchain implemented in Rust"
+license = "MIT"
+
+[[bin]]
+name = "rust_blockchain"
+path = "src/main.rs"
+
+[dependencies]
+# SHA-256 hashing of block contents.
+sha2 = "0.10"
+# Human-readable UTC timestamps for each block.
+chrono = "0.4"
